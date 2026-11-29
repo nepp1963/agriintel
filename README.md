@@ -42,5 +42,5 @@ Traditional agricultural portals often bury critical insights beneath dense acad
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/AgriIntelPH.git
-   cd AgriIntelPH
+   git clone https://github.com/nepp1963/agriintel.git
+   cd agriintel
